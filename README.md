@@ -1,6 +1,23 @@
-# Storyloom — Interactive Publishing
+<div align="center">
 
-A full-stack web application for creating and viewing interactive articles with modal/popup-based content elements.
+<img src="./frontend/public/logo.svg" alt="StoryLoom logo" width="80" />
+
+<h1>StoryLoom — Interactive Publishing</h1>
+
+<p>Create and explore interactive articles enriched with modal annotations and image hotspots, powered by a block-based editor.</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-149eca?logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Django-092e20?logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169e1?logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Docker-2496ed?logo=docker&logoColor=white" alt="Docker" />
+</p>
+
+</div>
+
+---
 
 ## Tech Stack
 
